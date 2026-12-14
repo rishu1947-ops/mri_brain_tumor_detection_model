@@ -1,4 +1,4 @@
-# mri_brain_tumor_detection_model
+# Brain Tumor Detection from MRI Scans (CNN, PyTorch)
 
 
 This project implements a Convolutional Neural Network (CNN) using PyTorch to classify Brain MRI images as either containing a tumor ('yes') or not containing a tumor ('no').
